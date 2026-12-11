@@ -1,0 +1,13 @@
+fetch("https://dpfdqx72mx259.cloudfront.net/js/sellerUniversityWidgetLoader.min.js", {
+  "headers": {
+    "accept": "*/*",
+    "accept-language": "en-GB,en-US;q=0.9,en;q=0.8",
+    "cache-control": "no-cache",
+    "if-modified-since": "Tue, 08 Dec 2026 18:05:52 GMT",
+    "if-none-match": "W/\"151694bf49fb0115f02ceb49eaa84a5f\"",
+    "pragma": "no-cache",
+    "Referer": "https://sellercentral.amazon.in/"
+  },
+  "body": null,
+  "method": "GET"
+});
